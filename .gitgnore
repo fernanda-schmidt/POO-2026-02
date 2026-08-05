@@ -1,0 +1,65 @@
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+out/
+
+# =========================
+# Java
+# =========================
+*.class
+target/
+build/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Sistema Operacional
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Arquivos temporários
+# =========================
+*.tmp
+*.temp
+*.swp
+
+# =========================
+# Documentos pessoais
+# =========================
+docs/
+documentos/
+anotacoes/
+notas/
+estudos/
+resumos/
+slides/
+pdf/
+materiais/
+privado/
+study/
+
+# PDFs, Word, PowerPoint e similares
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.odt
+
+# Arquivos Markdown de anotações
+# (o README continua sendo versionado)
+notes.md
+anotacoes.md
+
+# VS Code (opcional)
+.vscode/
+
