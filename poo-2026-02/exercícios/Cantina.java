@@ -5,36 +5,40 @@ public class Cantina {
         Scanner scanner = new Scanner(System.in);
 
         double total = 0;
+        int opcao;
 
-        System.out.println("=== CANTINA DA ESCOLA ===");
-        System.out.println("1 - Registrar venda");
-        System.out.println("2 - Consultar total");
-        System.out.println("0 - Encerrar");
+        do {
+            System.out.println("\n=== CANTINA DA ESCOLA ===");
+            System.out.println("1 - Registrar venda");
+            System.out.println("2 - Consultar total");
+            System.out.println("0 - Encerrar");
 
-        System.out.print("Escolha uma opção: ");
-        int opcao = scanner.nextInt();
+            System.out.print("Escolha uma opção: ");
+            opcao = scanner.nextInt();
 
-        switch (opcao) {
-            case 1:
-                System.out.print("Digite o valor da venda: R$ ");
-                double venda = scanner.nextDouble();
+            switch (opcao) {
+                case 1:
+                    System.out.print("Digite o valor da venda: R$ ");
+                    double venda = scanner.nextDouble();
 
-                total += venda;
+                    total += venda;
 
-                System.out.println("Venda registrada!");
-                break;
+                    System.out.println("Venda registrada!");
+                    break;
 
-            case 2:
-                System.out.printf("Total de vendas: R$ %.2f%n", total);
-                break;
+                case 2:
+                    System.out.printf("Total de vendas: R$ %.2f%n", total);
+                    break;
 
-            case 0:
-                System.out.println("Cantina encerrada.");
-                break;
+                case 0:
+                    System.out.println("Cantina encerrada.");
+                    break;
 
-            default:
-                System.out.println("Opção inválida.");
-        }
+                default:
+                    System.out.println("Opção inválida.");
+            }
+
+        } while (opcao != 0);
 
         scanner.close();
     }
